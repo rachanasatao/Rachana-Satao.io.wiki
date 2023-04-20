@@ -27,3 +27,32 @@ Email : rachana.satao@gmail.com, rachana.borawake1@gmail.com
 * Domain Knowledge: IoT - Internet of Things, WSN - Wireless Sensor Network, Image Processing, Database Management, Cyber security, Network security, Machine Learning, OOP, C, C++. Completed projects in OOP, C++, and Java.
 * Skills: Project and Team Management, Learning new technologies, familiar with Agile development environment, Technical content writing and Project documentation.
 * Tools and Technology: GitHub, Git Bash, Visual studio with Markdown, Azure DevOps, RoboHelp, Snagit, Rational Rose tool, Mendeley, MS Word, MS Visio, Adobe Acrobat, HTML, DITA using oXygen XML Editor and XMetaL xml editor.
+
+## Technical Writing Experience
+* Online helps, Lab Manuals, and Instructional manuals
+* Training presentations, International Journals/Research papers
+* Proceedings for international conferences
+* Worked as reviewer for various international journal publications
+* Thesis writing
+* Video recordings for students for various technical subjects
+* Video recordings for professional agencies
+* Expert in various authoring, screen capturing and diagram generation tools
+
+## Experience
+### Microsoft Corporation (through: Aquent LLC/Transcent Communication Services - Remote)
+**Duration:** 23 Nov 2021 to till date
+**Designation:** Senior Technical Writer @ Microsoft, USA
+* Technology: GitHub, Git Bash, Visual studio code with Markdown, and Azure DevOps
+* Creating and maintaining documents for Microsoft Corporation documentation using Microsoft Writing Style Guide (Content and Learning Department, US).
+* Updating highly technical documentation with various programming languages.
+* Testing and validating technical documents for recent versions of Microsoft products.
+* Interacting with SME’s, developers and content managers for new document creation.
+* Communicating with developers, SME’s, and Managers for planning and maintenance of the current and new documentation.
+* Reviewing the documents for quality improvements.
+* Conducting induction programs for new writers.
+* Coordinating with global team for variety of projects.
+* Participating in recruitment process for global team.
+* Resolving Indian team Technical issues.
+
+
+
