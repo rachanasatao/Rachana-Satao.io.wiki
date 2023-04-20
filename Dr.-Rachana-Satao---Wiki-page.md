@@ -39,7 +39,7 @@ Email : rachana.satao@gmail.com, rachana.borawake1@gmail.com
 * Expert in various authoring, screen capturing and diagram generation tools
 
 ## Experience
-### Microsoft Corporation (through: Aquent LLC/Transcent Communication Services - Remote)
+### Microsoft Corporation (Aquent LLC)
 **Duration:** 23 Nov 2021 to till date
 **Designation:** Senior Technical Writer @ Microsoft, USA
 * Technology: GitHub, Git Bash, Visual studio code with Markdown, and Azure DevOps
