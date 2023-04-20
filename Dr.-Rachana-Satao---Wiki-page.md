@@ -1,6 +1,6 @@
 
 # Resume
-[[https://github.com/rachanasatao/Rachana-Satao.io/docs/pages/profile.png|alt=rachana]]
+[[https://github.com/rachanasatao/Rachana-Satao.io/blob/main/docs/pages/profile.png|alt=rachana]]
 
 ## Address:
 B-404, Grand View-7, Phase I, Near Ashok Leyland,
