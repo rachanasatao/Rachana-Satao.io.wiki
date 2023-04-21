@@ -12,9 +12,10 @@ Mobile :+91 8380089877, 9405009877
 Email : rachana.satao@gmail.com, rachana.borawake1@gmail.com
 
 ## Education
-* Ph.D. in Computer Engineering from Savitribai Phule Pune University (SPPU), Pune.
-* M. E. CSE-IT with First Class from Savitribai Phule Pune University (SPPU), Pune.
-* B. E. Computer Engineering with Distinction from SPPU, Pune.
+* **Ph.D. in Computer Engineering** from Savitribai Phule Pune University (SPPU), Pune.
+* **M. E. CSE-IT** with First Class from Savitribai Phule Pune University (SPPU), Pune.
+* **B. E. Computer Engineering** with Distinction from SPPU, Pune.
+* Additional Qualification:Diploma in Technical Communication (Technowrites Pvt. Ltd, Pune).
 
 ## Highlights
 * 50+ International Publications with 130+ citations.
@@ -39,8 +40,22 @@ Email : rachana.satao@gmail.com, rachana.borawake1@gmail.com
 * Expert in various authoring, screen capturing and diagram generation tools
 
 ## Experience
-### Microsoft Corporation (Aquent LLC)
-**Duration:** 23 Nov 2021 to till date
+### Tavisca, a cxLoyalty Technology Platform (Division of JP Morgan Chase & Co. Pune) · Full-time
+**Duration:** 17 Aug 2022 to till date
+**Designation:** Senior Technical Writer
+* Technology: GitHub, Git Bash, Visual studio code with Markdown, HTML, Swagger, Postman.
+* Creating and maintaining API documentation for developers.
+* Updating highly technical documentation with various programming languages.
+* Testing and validating technical documents for recent versions.
+* Interacting with SME’s, developers and content managers for new document creation.
+* Communicating with developers, SME’s, and Managers for planning and maintenance of the current and new documentation.
+* Reviewing the documents for quality improvements.
+* Conducting induction programs for new writers.
+* Participating in recruitment process for global team.
+* Resolving Indian team Technical issues.
+
+### Microsoft Corporation (Aquent LLC - Remote)
+**Duration:** 23 Nov 2021 to 12 Aug 2022
 **Designation:** Senior Technical Writer @ Microsoft, USA
 * Technology: GitHub, Git Bash, Visual studio code with Markdown, and Azure DevOps
 * Creating and maintaining documents for Microsoft Corporation documentation using Microsoft Writing Style Guide (Content and Learning Department, US).
@@ -54,5 +69,16 @@ Email : rachana.satao@gmail.com, rachana.borawake1@gmail.com
 * Participating in recruitment process for global team.
 * Resolving Indian team Technical issues.
 
+### LINC Education Services Pvt. Ltd. (Remote- Part Time)
+* **Duration:** 25 May 2020 to 15 Nov 2021
+* **Designation:** Academic Expert (Consultant – SME / Content writing)
+* **Completed Projects for Australian Clients:**
+All projects include Content writing for Diploma / UG students of Australian students for subjects such as Principles of Business Information, Introduction to Programming, Programming Fundamentals, System Analysis, and Computer Networking and Digital Communication.
+
+### Smt. Kashibai Navale College of Engineering, Pune
+* **Duration:** 10 Oct 2003 to 12 Nov 2021
+* **Designation:** Assistant Professor (University Appointment) - Technical Writing and Documentation Expert
+* **Subjects Taught:**
+Wireless Sensor Network, Data Structures & Files, System Programming & Operating System, High Performance Computing, Principles of Programming Languages, System Programming, Computer Graphics, Digital Electronics and Logic Design, COBOL, HTML & JavaScript, Core Java, Operating System (Linux), Object Oriented Modeling and Design, Theory of Computation, Data Communication & Wireless Sensor Network, Distributed Operating System (BE), Distributed System (ME), Wireless Communication (ME).
 
 
