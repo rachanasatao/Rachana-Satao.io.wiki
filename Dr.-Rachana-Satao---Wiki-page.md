@@ -41,8 +41,8 @@ Email : rachana.satao@gmail.com, rachana.borawake1@gmail.com
 
 ## Experience
 ### Tavisca, a cxLoyalty Technology Platform (Division of JP Morgan Chase & Co. Pune) · Full-time
-**Duration:** 17 Aug 2022 to till date
-**Designation:** Senior Technical Writer
+* **Duration:** 17 Aug 2022 to till date
+* **Designation:** Senior Technical Writer
 * Technology: GitHub, Git Bash, Visual studio code with Markdown, HTML, Swagger, Postman.
 * Creating and maintaining API documentation for developers.
 * Updating highly technical documentation with various programming languages.
@@ -55,8 +55,8 @@ Email : rachana.satao@gmail.com, rachana.borawake1@gmail.com
 * Resolving Indian team Technical issues.
 
 ### Microsoft Corporation (Aquent LLC - Remote)
-**Duration:** 23 Nov 2021 to 12 Aug 2022
-**Designation:** Senior Technical Writer @ Microsoft, USA
+* **Duration:** 23 Nov 2021 to 12 Aug 2022
+* **Designation:** Senior Technical Writer @ Microsoft, USA
 * Technology: GitHub, Git Bash, Visual studio code with Markdown, and Azure DevOps
 * Creating and maintaining documents for Microsoft Corporation documentation using Microsoft Writing Style Guide (Content and Learning Department, US).
 * Updating highly technical documentation with various programming languages.
