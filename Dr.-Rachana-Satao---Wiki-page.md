@@ -30,14 +30,14 @@ Email : rachana.satao@gmail.com, rachana.borawake1@gmail.com
 * **Tools and Technology:** GitHub, Git Bash, Visual studio with Markdown, Azure DevOps, RoboHelp, Snagit, Rational Rose tool, Mendeley, MS Word, MS Visio, Adobe Acrobat, HTML, DITA using oXygen XML Editor and XMetaL xml editor.
 
 ## Technical Writing Experience
-* Online helps, Lab Manuals, and Instructional manuals
-* Training presentations, International Journals/Research papers
-* Proceedings for international conferences
-* Worked as reviewer for various international journal publications
-* Thesis writing
-* Video recordings for students for various technical subjects
-* Video recordings for professional agencies
-* Expert in various authoring, screen capturing and diagram generation tools
+* Online helps, Lab Manuals, and Instructional manuals.
+* Training presentations, International Journals/Research papers.
+* Proceedings for international conferences.
+* Worked as reviewer for various international journal publications.
+* Thesis writing.
+* Video recordings for students for various technical subjects.
+* Video recordings for professional agencies.
+* Expert in various authoring, screen capturing and diagram generation tools.
 
 ## Experience
 ### Tavisca, a cxLoyalty Technology Platform (Division of JP Morgan Chase & Co. Pune) · Full-time
