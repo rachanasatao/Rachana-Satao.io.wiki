@@ -24,10 +24,10 @@ Email : rachana.satao@gmail.com, rachana.borawake1@gmail.com
 * YouTube channel (OOP) - https://www.youtube.com/channel/UCCONgZOpdOPS8KHZZ-RiUxA
 * 18+ years of Academic Experience in Teaching to B.E. and M.E. students.
 * 6+ years of experience in Technical writing, Content writing and Research writing for Global clients.
-* Book Publications: 2 Technical books published for Computer Engineering.
-* Domain Knowledge: IoT - Internet of Things, WSN - Wireless Sensor Network, Image Processing, Database Management, Cyber security, Network security, Machine Learning, OOP, C, C++. Completed projects in OOP, C++, and Java.
-* Skills: Project and Team Management, Learning new technologies, familiar with Agile development environment, Technical content writing and Project documentation.
-* Tools and Technology: GitHub, Git Bash, Visual studio with Markdown, Azure DevOps, RoboHelp, Snagit, Rational Rose tool, Mendeley, MS Word, MS Visio, Adobe Acrobat, HTML, DITA using oXygen XML Editor and XMetaL xml editor.
+* **Book Publications: **2 Technical books published for Computer Engineering.
+* **Domain Knowledge:** IoT - Internet of Things, WSN - Wireless Sensor Network, Image Processing, Database Management, Cyber security, Network security, Machine Learning, OOP, C, C++. Completed projects in OOP, C++, and Java.
+* **Skills:** Project and Team Management, Learning new technologies, familiar with Agile development environment, Technical content writing and Project documentation, API documentation.
+* **Tools and Technology:** GitHub, Git Bash, Visual studio with Markdown, Azure DevOps, RoboHelp, Snagit, Rational Rose tool, Mendeley, MS Word, MS Visio, Adobe Acrobat, HTML, DITA using oXygen XML Editor and XMetaL xml editor.
 
 ## Technical Writing Experience
 * Online helps, Lab Manuals, and Instructional manuals
