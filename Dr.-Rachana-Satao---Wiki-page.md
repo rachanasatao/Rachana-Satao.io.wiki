@@ -43,7 +43,7 @@ Email : rachana.satao@gmail.com, rachana.borawake1@gmail.com
 * Expert in various authoring, screen capturing and diagram generation tools.
 
 ## Experience
-### Tavisca, a cxLoyalty Technology Platform (Division of JP Morgan Chase & Co. Pune) · Full-time
+### JPMorgan Chase & Co., Pune · Full-time
 * **Duration:** 17 Aug 2022 to till date
 * **Designation:** Senior Technical Writer
 * **Technology:** GitHub, Git Bash, Visual studio code with Markdown, HTML, Swagger, Postman.
@@ -72,9 +72,9 @@ Email : rachana.satao@gmail.com, rachana.borawake1@gmail.com
 * Participating in recruitment process for global team.
 * Resolving Indian team technical issues.
 * **Sample Documents online:**
-*[Sample 1](https://learn.microsoft.com/en-us/dotnet/desktop/winforms/printing/overview?view=netdesktop-6.0)
-*[Sample 2](https://learn.microsoft.com/en-us/dotnet/desktop/winforms/data/design-great-data-sources?view=netdesktop-6.0)
-*[Sample 3](https://learn.microsoft.com/en-us/azure/api-management/visual-studio-code-tutorial)
+* [Sample 1](https://learn.microsoft.com/en-us/dotnet/desktop/winforms/printing/overview?view=netdesktop-6.0)
+* [Sample 2](https://learn.microsoft.com/en-us/dotnet/desktop/winforms/data/design-great-data-sources?view=netdesktop-6.0)
+* [Sample 3](https://learn.microsoft.com/en-us/azure/api-management/visual-studio-code-tutorial)
 
 ### LINC Education Services Pvt. Ltd. (Remote- Part Time)
 * **Duration:** 25 May 2020 to 15 Nov 2021
