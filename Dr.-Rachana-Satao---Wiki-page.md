@@ -72,9 +72,9 @@ Email : rachana.satao@gmail.com, rachana.borawake1@gmail.com
 * Participating in recruitment process for global team.
 * Resolving Indian team technical issues.
 * **Sample Documents online:**
-* [Sample 1](https://learn.microsoft.com/en-us/dotnet/desktop/winforms/printing/overview?view=netdesktop-6.0)
-* [Sample 2](https://learn.microsoft.com/en-us/dotnet/desktop/winforms/data/design-great-data-sources?view=netdesktop-6.0)
-* [Sample 3](https://learn.microsoft.com/en-us/azure/api-management/visual-studio-code-tutorial)
+[Sample 1](https://learn.microsoft.com/en-us/dotnet/desktop/winforms/printing/overview?view=netdesktop-6.0),
+[Sample 2](https://learn.microsoft.com/en-us/dotnet/desktop/winforms/data/design-great-data-sources?view=netdesktop-6.0),
+[Sample 3](https://learn.microsoft.com/en-us/azure/api-management/visual-studio-code-tutorial)
 
 ### LINC Education Services Pvt. Ltd. (Remote- Part Time)
 * **Duration:** 25 May 2020 to 15 Nov 2021
