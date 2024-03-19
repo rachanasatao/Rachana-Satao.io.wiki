@@ -15,7 +15,10 @@ Email : rachana.satao@gmail.com, rachana.borawake1@gmail.com
 * **Ph.D. in Computer Engineering** from Savitribai Phule Pune University (SPPU), Pune.
 * **M. E. CSE-IT** with First Class from Savitribai Phule Pune University (SPPU), Pune.
 * **B. E. Computer Engineering** with Distinction from SPPU, Pune.
-* Additional Qualification:Diploma in Technical Communication (Technowrites Pvt. Ltd, Pune).
+
+## Additional Qualification:
+* **Diploma in Technical Communication (Technowrites Pvt. Ltd, Pune).
+* **AWS Certified Cloud Practitioner - Amazon Web Services (AWS), Issued Sep 2023-Expires Sep 2026.
 
 ## Highlights
 * 50+ International Publications with 130+ citations.
@@ -67,7 +70,11 @@ Email : rachana.satao@gmail.com, rachana.borawake1@gmail.com
 * Conducting induction programs for new writers.
 * Coordinating with global team for variety of projects.
 * Participating in recruitment process for global team.
-* Resolving Indian team Technical issues.
+* Resolving Indian team technical issues.
+* **Sample Documents online:**
+*[Sample 1](https://learn.microsoft.com/en-us/dotnet/desktop/winforms/printing/overview?view=netdesktop-6.0)
+*[Sample 2](https://learn.microsoft.com/en-us/dotnet/desktop/winforms/data/design-great-data-sources?view=netdesktop-6.0)
+*[Sample 3](https://learn.microsoft.com/en-us/azure/api-management/visual-studio-code-tutorial)
 
 ### LINC Education Services Pvt. Ltd. (Remote- Part Time)
 * **Duration:** 25 May 2020 to 15 Nov 2021
@@ -80,5 +87,3 @@ All projects include Content writing for Diploma / UG students of Australian stu
 * **Designation:** Assistant Professor (University Appointment) - Technical Writing and Documentation Expert
 * **Subjects Taught:**
 Wireless Sensor Network, Data Structures & Files, System Programming & Operating System, High Performance Computing, Principles of Programming Languages, System Programming, Computer Graphics, Digital Electronics and Logic Design, COBOL, HTML & JavaScript, Core Java, Operating System (Linux), Object Oriented Modeling and Design, Theory of Computation, Data Communication & Wireless Sensor Network, Distributed Operating System (BE), Distributed System (ME), Wireless Communication (ME).
-
-
