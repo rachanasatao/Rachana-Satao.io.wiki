@@ -17,8 +17,8 @@ Email : rachana.satao@gmail.com, rachana.borawake1@gmail.com
 * **B. E. Computer Engineering** with Distinction from SPPU, Pune.
 
 ## Additional Qualification:
-* **Diploma in Technical Communication (Technowrites Pvt. Ltd, Pune).
-* **AWS Certified Cloud Practitioner - Amazon Web Services (AWS), Issued Sep 2023-Expires Sep 2026.
+* Diploma in Technical Communication (Technowrites Pvt. Ltd, Pune).
+* AWS Certified Cloud Practitioner - Amazon Web Services (AWS), Issued Sep 2023-Expires Sep 2026.
 
 ## Highlights
 * 50+ International Publications with 130+ citations.
