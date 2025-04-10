@@ -19,6 +19,9 @@ Email : rachana.satao@gmail.com, rachana.borawake1@gmail.com
 ## Additional Qualification:
 * Diploma in Technical Communication (Technowrites Pvt. Ltd, Pune).
 * AWS Certified Cloud Practitioner - Amazon Web Services (AWS), Issued Sep 2023-Expires Sep 2026.
+* Certified Scrum Product Owner (CSPO) - Scrum AllianceScrum Alliance, Issued Aug 2024 · Expires Aug 2026.
+* Udemy Certificate - "OpenAPI Specification & Swagger Tools - Zero To Master OpenAPI Specification & Swagger Tools - Zero To Master" Issued Jan 2025.
+* Udemy Certificate - "YAML zero to Master YAML zero to Master" Issued Mar 2025.
 
 ## Highlights
 * 50+ International Publications with 130+ citations.
